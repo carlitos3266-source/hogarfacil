@@ -23,10 +23,14 @@ function catalogo() {
   function pintar() {
     chips.innerHTML = ['<button type="button" class="chip" data-cat="" aria-pressed="' + (activa === "") + '">Todo</button>']
       .concat(cats.map((c) => '<button type="button" class="chip" data-cat="' + esc(c) + '" aria-pressed="' + (activa === c) + '">' + esc(c) + "</button>")).join("");
-    const lista = PRODUCTOS.filter((p) => !activa || p.categoria === activa);
-    grid.innerHTML = lista.length ? lista.map(tarjeta).join("") : '<div class="state">Pronto tendremos productos aquí.</div>';
+    const q = (document.querySelector("[data-buscar]") || {}).value || "";
+    const nq = q.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const lista = PRODUCTOS.filter((p) => (!activa || p.categoria === activa) && (!nq || p.nombre.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").includes(nq)));
+    grid.innerHTML = lista.length ? lista.map(tarjeta).join("") : '<div class="state">No encontramos productos con esa búsqueda.</div>';
   }
   chips.addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) { activa = b.dataset.cat; pintar(); } });
+  const buscar = document.querySelector("[data-buscar]");
+  if (buscar) buscar.addEventListener("input", pintar);
   pintar();
 }
 
@@ -39,11 +43,13 @@ function ficha() {
   document.title = p.nombre + " | " + TIENDA.nombre;
   const md = document.querySelector('meta[name="description"]'); if (md) md.setAttribute("content", p.descripcion[0]);
   const wa = TIENDA.whatsapp
-    ? "https://wa.me/" + TIENDA.whatsapp + "?text=" + encodeURIComponent("Hola, quiero el producto: " + p.nombre + " (" + precio(p.precio) + ").")
+    ? "https://wa.me/" + TIENDA.whatsapp + "?text=" + encodeURIComponent("Hola, quiero comprar: " + p.nombre + " (" + precio(p.precio) + "). " + (p.linkPago ? "Tengo una pregunta." : "¿Me envías el link de pago?"))
     : "";
   let comprar;
   if (p.linkPago) {
     comprar = '<a class="btn" href="' + esc(p.linkPago) + '" target="_blank" rel="noopener">Pagar con Mercado Pago</a>';
+  } else if (wa) {
+    comprar = '<a class="btn" href="' + wa + '" target="_blank" rel="noopener">Pedir por WhatsApp</a>';
   } else {
     comprar = '<button type="button" class="btn" disabled>Muy pronto</button>';
   }
@@ -53,10 +59,11 @@ function ficha() {
     "<div><h1>" + esc(p.nombre) + "</h1>" +
     (p.cinta ? '<span class="chip" aria-pressed="false">' + esc(p.cinta) + "</span>" : "") +
     '<p><span class="price">' + precio(p.precio) + "</span>" + (p.antes > p.precio ? '<span class="was">' + precio(p.antes) + "</span>" : "") + "</p>" +
-    '<div class="buy">' + comprar + (wa ? ' <a class="btn ghost" href="' + wa + '" target="_blank" rel="noopener">Preguntar por WhatsApp</a>' : "") + "</div>" +
+    '<div class="buy">' + comprar + (wa && p.linkPago ? ' <a class="btn ghost" href="' + wa + '" target="_blank" rel="noopener">Preguntar por WhatsApp</a>' : "") + "</div>" +
     '<div class="pasos"><strong>Cómo comprar</strong><ol>' +
-    "<li>Paga con Mercado Pago (tarjeta, PSE, Nequi o efectivo en puntos autorizados).</li>" +
-    "<li>Al pagar, Mercado Pago te pide tu correo. Te escribimos a ese correo para confirmar tu dirección de entrega.</li>" +
+    (p.linkPago
+      ? "<li>Paga con Mercado Pago (tarjeta, PSE, Nequi o efectivo en puntos autorizados).</li><li>Al pagar, Mercado Pago te pide tu correo. Te escribimos para confirmar tu dirección de entrega.</li>"
+      : "<li>Escríbenos por WhatsApp con el botón de arriba.</li><li>Te enviamos el link de pago de Mercado Pago (tarjeta, PSE, Nequi o efectivo) y confirmamos tu dirección.</li>") +
     "<li>Te confirmamos y despachamos en máximo 2 días hábiles. Envío gratis.</li></ol></div>" +
     '<div class="desc">' + p.descripcion.map((d) => "<p>" + esc(d) + "</p>").join("") + "</div>" +
     "<details><summary>Envío y pago</summary><p>Pago anticipado en línea. Envío gratis a toda Colombia: de 2 a 5 días hábiles en ciudades principales y de 4 a 8 en municipios.</p></details>" +

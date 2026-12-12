@@ -117,3 +117,6 @@ footer.site li { margin: 4px 0; }
 
 .pasos { background: var(--bg-soft); border-radius: var(--radius); padding: 14px 18px; margin: 12px 0 18px; }
 .pasos ol { margin: 8px 0 0; padding-left: 22px; }
+
+input[type="search"] { font-size: 1rem; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; min-width: 220px; margin-left: 6px; }
+/* data-buscar */
