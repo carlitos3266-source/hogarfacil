@@ -29,7 +29,7 @@ export const PRODUCTOS = [
       "Altura ajustable y mango cómodo de sostener.",
       "Ideal para salir a caminar, viajar o tener a mano en casa."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1eBJzmG"
   },
   {
     id: "tapete-diatomita",
@@ -42,7 +42,7 @@ export const PRODUCTOS = [
       "Evita el tapete de tela húmedo y con mal olor.",
       "Fácil de limpiar: basta con lijarlo suavemente cuando pierda absorción."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2QZuXCp"
   },
   {
     id: "lampara-solar",
@@ -55,7 +55,7 @@ export const PRODUCTOS = [
       "Sin cables ni consumo de luz.",
       "Para entradas, patios, garajes y pasillos exteriores."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2dhB6Kr"
   },
   {
     id: "gafas-lupa",
@@ -68,7 +68,7 @@ export const PRODUCTOS = [
       "Livianas y fáciles de usar.",
       "No reemplazan la fórmula de tu optómetra."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1zcthJW"
   },
   {
     id: "cojin-piernas",
@@ -81,7 +81,7 @@ export const PRODUCTOS = [
       "Mantiene las rodillas separadas y la postura cómoda.",
       "Funda lavable."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2N1ciwj"
   },
   {
     id: "mini-masajeador",
@@ -94,6 +94,6 @@ export const PRODUCTOS = [
       "Recargable por USB y fácil de llevar.",
       "Para momentos de descanso en cuello, espalda, brazos o piernas."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/24P8vyg"
   }
 ];

@@ -56,7 +56,7 @@ function ficha() {
     '<div class="buy">' + comprar + (wa ? ' <a class="btn ghost" href="' + wa + '" target="_blank" rel="noopener">Preguntar por WhatsApp</a>' : "") + "</div>" +
     '<div class="pasos"><strong>Cómo comprar</strong><ol>' +
     "<li>Paga con Mercado Pago (tarjeta, PSE, Nequi o efectivo en puntos autorizados).</li>" +
-    "<li>Al pagar, escribe tu nombre, celular y dirección de entrega en el formulario de Mercado Pago.</li>" +
+    "<li>Al pagar, Mercado Pago te pide tu correo. Te escribimos a ese correo para confirmar tu dirección de entrega.</li>" +
     "<li>Te confirmamos y despachamos en máximo 2 días hábiles. Envío gratis.</li></ol></div>" +
     '<div class="desc">' + p.descripcion.map((d) => "<p>" + esc(d) + "</p>").join("") + "</div>" +
     "<details><summary>Envío y pago</summary><p>Pago anticipado en línea. Envío gratis a toda Colombia: de 2 a 5 días hábiles en ciudades principales y de 4 a 8 en municipios.</p></details>" +
