@@ -106,7 +106,7 @@ export const PRODUCTOS = [
       "Plantillas para decorar paredes con pintura sin ser experto.",
       "Se fijan a la pared y se pintan encima para lograr diseños uniformes."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1TrAEBP"
   },
   {
     id: "maletin-deportivo-porta-celular-y-botell",
@@ -118,7 +118,7 @@ export const PRODUCTOS = [
       "Maletín deportivo con espacio para el celular y la botella de agua.",
       "Práctico para el gimnasio, salir a caminar o montar bicicleta."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/12djys5"
   },
   {
     id: "termo-metalico-en-acero-con-tapa-de-bamb",
@@ -130,7 +130,7 @@ export const PRODUCTOS = [
       "Termo metálico en acero con tapa en bambú.",
       "Ideal para llevar bebidas calientes o frías al trabajo o de viaje."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/22zDogg"
   },
   {
     id: "plantillas-para-arco-y-pie-plano-par",
@@ -142,7 +142,7 @@ export const PRODUCTOS = [
       "Par de plantillas para dar soporte al arco del pie.",
       "Se ponen dentro del zapato y ayudan a caminar con más comodidad."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/236Eb8S"
   },
   {
     id: "rodillera-con-terapia-de-calor",
@@ -154,7 +154,7 @@ export const PRODUCTOS = [
       "Rodillera que aplica calor en la rodilla.",
       "Para momentos de descanso y comodidad en casa."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2eeyodo"
   },
   {
     id: "set-de-3-almohadas-siliconadas-40x60",
@@ -166,7 +166,7 @@ export const PRODUCTOS = [
       "Set de 3 almohadas siliconadas de 40 x 60 cm.",
       "Suaves y fáciles de acomodar para un mejor descanso."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1xrxKfn"
   },
   {
     id: "ventilador-enfriador-portatil",
@@ -178,7 +178,7 @@ export const PRODUCTOS = [
       "Ventilador enfriador portátil para escritorio o mesa de noche.",
       "Refresca el espacio cercano sin instalación."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2kBdXUW"
   },
   {
     id: "combo-tobillera-y-rodillera",
@@ -190,7 +190,7 @@ export const PRODUCTOS = [
       "Combo de una tobillera y una rodillera de soporte.",
       "Para hacer deporte o caminar con más seguridad."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1C8sXkr"
   },
   {
     id: "cepillo-de-limpieza-inalambrico-5-en-1",
@@ -202,7 +202,7 @@ export const PRODUCTOS = [
       "Cepillo inalámbrico con 5 cabezales para limpiar baños, cocina y rincones.",
       "Recargable y fácil de usar."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2xiCxVP"
   },
   {
     id: "masajeador-de-cojin-con-plantillas-depor",
@@ -214,7 +214,7 @@ export const PRODUCTOS = [
       "Masajeador tipo cojín con plantillas deportivas incluidas.",
       "Para relajarse después de un día largo."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2rfxtK7"
   },
   {
     id: "ventilador-portatil-para-carro",
@@ -226,7 +226,7 @@ export const PRODUCTOS = [
       "Ventilador portátil que se conecta en el carro.",
       "Mantiene el aire en movimiento en los trayectos largos."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1G35MtD"
   },
   {
     id: "organizador-de-pared-3-niveles-para-coci",
@@ -238,7 +238,7 @@ export const PRODUCTOS = [
       "Organizador de pared de 3 niveles para cocina o baño.",
       "Libera espacio y deja todo a la mano."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1GJJYrc"
   },
   {
     id: "tapete-de-pasto-para-entrenar-mascotas",
@@ -250,7 +250,7 @@ export const PRODUCTOS = [
       "Tapete de pasto sintético para enseñar a la mascota dónde hacer sus necesidades.",
       "Fácil de limpiar."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2kco5Gh"
   },
   {
     id: "mini-ventilador-portatil-360",
@@ -262,7 +262,7 @@ export const PRODUCTOS = [
       "Mini ventilador portátil que gira 360°.",
       "Pequeño, práctico y fácil de llevar."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/28jXvJw"
   },
   {
     id: "zapatero-de-tela-para-closet-10-niveles",
@@ -274,7 +274,7 @@ export const PRODUCTOS = [
       "Zapatero de tela de 10 niveles para el clóset.",
       "Ordena los zapatos y los protege del polvo."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2naba8W"
   },
   {
     id: "cojin-para-columna",
@@ -286,7 +286,7 @@ export const PRODUCTOS = [
       "Cojín de apoyo para la espalda al estar sentado.",
       "Para la silla de la oficina, el carro o el sofá."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2LAF7vq"
   },
   {
     id: "cojin-de-gel-para-asiento",
@@ -298,7 +298,7 @@ export const PRODUCTOS = [
       "Cojín de gel para el asiento.",
       "Hace más cómodo estar sentado en silla o bicicleta."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2cD8ZXh"
   },
   {
     id: "masajeador-de-pies-relajante",
@@ -310,7 +310,7 @@ export const PRODUCTOS = [
       "Masajeador de pies para momentos de descanso.",
       "Fácil de usar en casa mientras ves televisión."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/14Qghkb"
   },
   {
     id: "plantillas-de-silicona-para-aumentar-alt",
@@ -322,7 +322,7 @@ export const PRODUCTOS = [
       "Plantillas de silicona que se ponen dentro del zapato.",
       "Dan algunos centímetros de altura de forma discreta."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2fyKBp2"
   },
   {
     id: "mini-lampara-led-recargable-para-unas",
@@ -334,7 +334,7 @@ export const PRODUCTOS = [
       "Mini lámpara LED recargable, ideal para manicure y trabajos de detalle.",
       "Sin cables mientras está cargada."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1NgN4vU"
   },
   {
     id: "rodillera-termica",
@@ -346,7 +346,7 @@ export const PRODUCTOS = [
       "Rodillera térmica que conserva el calor en la rodilla.",
       "Ajustable y cómoda de llevar."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2qFXYhY"
   },
   {
     id: "lampara-led-recargable",
@@ -358,7 +358,7 @@ export const PRODUCTOS = [
       "Lámpara LED recargable para cortes de luz, camping o el patio.",
       "Sin cables mientras está cargada."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1VG5HXF"
   },
   {
     id: "zapatera-organizadora-para-closet-9-nive",
@@ -370,7 +370,7 @@ export const PRODUCTOS = [
       "Zapatera de 9 niveles para el clóset.",
       "Ordena los zapatos en poco espacio."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2WSywT2"
   },
   {
     id: "lampara-led-recargable-con-baterias",
@@ -382,7 +382,7 @@ export const PRODUCTOS = [
       "Lámpara LED recargable con baterías.",
       "Útil cuando se va la luz o para salir de noche."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1EKh53q"
   },
   {
     id: "termo-para-bebidas-con-pantalla-digital",
@@ -394,7 +394,7 @@ export const PRODUCTOS = [
       "Termo con pantalla digital que muestra la temperatura de la bebida.",
       "Para el café, el té o el agua de todo el día."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1daSETv"
   },
   {
     id: "pistola-masajeadora-frio-y-calor",
@@ -406,7 +406,7 @@ export const PRODUCTOS = [
       "Pistola masajeadora con función de frío y calor.",
       "Varios niveles de intensidad para relajarse."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1LVvrAs"
   },
   {
     id: "organizador-de-cocina-3-niveles",
@@ -418,7 +418,7 @@ export const PRODUCTOS = [
       "Organizador de cocina de 3 niveles.",
       "Para ollas, especias o mercado: todo ordenado y a la vista."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2FbkkLg"
   },
   {
     id: "botella-de-agua-plegable-de-silicona-2-l",
@@ -430,7 +430,7 @@ export const PRODUCTOS = [
       "Botella de silicona de 2 litros que se pliega cuando está vacía.",
       "Liviana para el gimnasio, el paseo o el trabajo."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1jHAueT"
   },
   {
     id: "cojin-termico-usb-para-silla",
@@ -442,7 +442,7 @@ export const PRODUCTOS = [
       "Cojín térmico que se conecta por USB para la silla.",
       "Ideal para días fríos en la oficina o en casa."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2xQMboV"
   },
   {
     id: "reflector-solar-de-9-led-multicolor-para",
@@ -454,7 +454,7 @@ export const PRODUCTOS = [
       "Reflector solar de 9 LED con luces de colores para el jardín.",
       "Se carga con el sol y no necesita cables."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1CXs4Cj"
   },
   {
     id: "zapatero-organizador-para-closet-5-nivel",
@@ -466,7 +466,7 @@ export const PRODUCTOS = [
       "Zapatero organizador de 5 niveles para el clóset.",
       "Ordena y aprovecha el espacio."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1dExqxk"
   },
   {
     id: "corral-para-mascotas-talla-m",
@@ -478,7 +478,7 @@ export const PRODUCTOS = [
       "Corral para mascotas talla M.",
       "Un espacio seguro para tu mascota dentro de casa."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2ewun43"
   },
   {
     id: "almohada-ortopedica-de-gel",
@@ -490,7 +490,7 @@ export const PRODUCTOS = [
       "Almohada de gel con forma ortopédica.",
       "Fresca y cómoda para dormir."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/118xoFP"
   },
   {
     id: "organizador-de-closet",
@@ -502,7 +502,7 @@ export const PRODUCTOS = [
       "Organizador de clóset para ropa y accesorios.",
       "Mantiene todo ordenado y fácil de encontrar."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2J4Bqr2"
   },
   {
     id: "cojin-para-coxis",
@@ -514,7 +514,7 @@ export const PRODUCTOS = [
       "Cojín con forma especial para la zona del coxis.",
       "Para estar sentado más cómodo."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2dfxcUc"
   },
   {
     id: "condimentero-organizador-de-especias",
@@ -526,7 +526,7 @@ export const PRODUCTOS = [
       "Condimentero organizador para tener las especias a la mano.",
       "Ordena la cocina y ahorra espacio."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1YLArUW"
   },
   {
     id: "combo-humidificador-de-madera-con-esenci",
@@ -538,7 +538,7 @@ export const PRODUCTOS = [
       "Combo de humidificador de madera con esencia aromática.",
       "Ambienta y aromatiza la habitación."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1NLcpZb"
   },
   {
     id: "lampara-led-recargable-plegable-de-escri",
@@ -550,7 +550,7 @@ export const PRODUCTOS = [
       "Lámpara LED recargable y plegable para escritorio.",
       "Para leer, estudiar o trabajar sin cables."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2N1E1Vt"
   },
   {
     id: "difusor-humidificador-nave-espacial",
@@ -562,7 +562,7 @@ export const PRODUCTOS = [
       "Difusor humidificador con diseño de nave espacial.",
       "Un detalle decorativo que ambienta la habitación."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1JzSzFw"
   },
   {
     id: "termometro-digital-de-cocina",
@@ -574,7 +574,7 @@ export const PRODUCTOS = [
       "Termómetro digital de cocina para carnes, líquidos y postres.",
       "Lectura rápida en pantalla."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/16dc8x1"
   },
   {
     id: "rodilleras-termicas-ajustables",
@@ -586,7 +586,7 @@ export const PRODUCTOS = [
       "Par de rodilleras térmicas ajustables.",
       "Conservan el calor y se ajustan a la rodilla."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/1iZMT4X"
   },
   {
     id: "estante-organizador-de-cocina",
@@ -598,7 +598,7 @@ export const PRODUCTOS = [
       "Estante organizador para ahorrar espacio en la cocina.",
       "Ideal para mesones y alacenas."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2jB5dMo"
   },
   {
     id: "ventilador-portatil-recargable",
@@ -610,7 +610,7 @@ export const PRODUCTOS = [
       "Ventilador portátil recargable.",
       "Para el escritorio, la cama o el carro."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/12iemE8"
   },
   {
     id: "masajeador-electrico-de-hombros",
@@ -622,7 +622,7 @@ export const PRODUCTOS = [
       "Masajeador eléctrico para hombros y cuello.",
       "Para relajarse después de un día de trabajo."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2cVsAex"
   },
   {
     id: "licuadora-termo-portatil",
@@ -634,7 +634,7 @@ export const PRODUCTOS = [
       "Licuadora portátil tipo termo, recargable.",
       "Prepara batidos y jugos donde estés."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/2QM99xD"
   },
   {
     id: "lampara-solar-de-jardin-para-exterior",
@@ -646,6 +646,6 @@ export const PRODUCTOS = [
       "Lámpara solar para exterior y jardín.",
       "Se carga con el sol y se enciende sola de noche."
     ],
-    linkPago: ""
+    linkPago: "https://mpago.li/13ozuNM"
   }
 ];
